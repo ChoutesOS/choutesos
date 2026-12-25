@@ -2,7 +2,10 @@ blank_issues_enabled: false
 contact_links:
   - name: Questions and help
     url: https://discord.gg/nYdsKv7Fra
-    about: Ask the Choutes Project community on Discord.
+    about: Ask the ChoutesOS community on Discord.
+  - name: Reddit
+    url: https://www.reddit.com/r/ChoutesOS/
+    about: Questions, screenshots of your desktop, and news on r/ChoutesOS.
   - name: Wiki
     url: https://help.choutes.com
     about: Guides and answers to common questions.
